@@ -1,0 +1,30 @@
+{
+  "positions": [
+    {
+      "id": "back-rank-1",
+      "title": "Back-rank mate",
+      "fen": "6k1/5ppp/8/8/8/8/5PPP/R5K1 w - - 0 1",
+      "moves": [
+        "Ra8#"
+      ],
+      "mateIn": 1
+    },
+    {
+      "id": "fork-1",
+      "title": "Knight fork on king and queen",
+      "fen": "q3k3/8/8/1N6/8/8/7P/4K3 w - - 0 1",
+      "moves": [
+        "Nc7+"
+      ]
+    },
+    {
+      "id": "opposition-1",
+      "title": "King and pawn: step around the enemy king",
+      "fen": "4k3/8/4K3/4P3/8/8/8/8 w - - 0 1",
+      "moves": [
+        "Kd6",
+        "Kf6"
+      ]
+    }
+  ]
+}

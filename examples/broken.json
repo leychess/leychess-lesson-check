@@ -1,0 +1,21 @@
+{
+  "positions": [
+    {
+      "id": "broken-1",
+      "title": "A mate lesson that teaches the wrong move (on purpose)",
+      "fen": "6k1/5ppp/8/8/8/8/5PPP/R5K1 w - - 0 1",
+      "moves": [
+        "Rb1"
+      ],
+      "mateIn": 1
+    },
+    {
+      "id": "broken-2",
+      "title": "Illegal move in the lesson data",
+      "fen": "6k1/5ppp/8/8/8/8/5PPP/R5K1 w - - 0 1",
+      "moves": [
+        "Qd8"
+      ]
+    }
+  ]
+}
