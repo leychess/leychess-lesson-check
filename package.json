@@ -1,0 +1,19 @@
+{
+  "name": "leychess-lesson-check",
+  "version": "0.1.0",
+  "description": "Check that chess lessons teach the right moves, using Stockfish.",
+  "license": "MIT",
+  "bin": { "lesson-check": "bin/lesson-check.js" },
+  "main": "src/check.js",
+  "files": ["bin", "src"],
+  "scripts": {
+    "test": "node --test",
+    "example": "node bin/lesson-check.js examples/lessons.json"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["chess", "stockfish", "lessons", "education", "uci", "validation"],
+  "dependencies": {
+    "chess.js": "1.4.0",
+    "stockfish": "19.0.1"
+  }
+}
